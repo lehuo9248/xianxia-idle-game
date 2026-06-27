@@ -1,0 +1,96 @@
+/* 修仙古风配色 — CSS变量 */
+:root {
+  --primary: #d4a84b;
+  --primary-light: #e8c06a;
+  --jade: #6abb98;
+  --jade-dark: #4a9a7a;
+  --danger: #d04848;
+  --success: #5aaa6a;
+  --purple: #a060c0;
+  --blue: #5a90c0;
+  --gold: #d4a84b;
+
+  --bg-ink: #08080e;
+  --bg-ink-light: #10111a;
+  --bg-card: #161822;
+  --bg-card-hover: #1e2030;
+  --bg-panel: #0e0f18;
+
+  --text-ink: #e0d8c8;
+  --text-dim: #706858;
+  --text-bright: #f5eedd;
+
+  --border-ink: #2a2d3a;
+  --border-gold: rgba(212, 168, 75, 0.35);
+
+  --glow-gold: rgba(212, 168, 75, 0.15);
+  --glow-jade: rgba(106, 187, 152, 0.15);
+}
+
+/* 亮色模式 */
+:root.light {
+  --primary: #8b6914;
+  --primary-light: #a07828;
+  --jade: #3a7a5a;
+  --jade-dark: #2a5a40;
+  --danger: #b33a3a;
+  --success: #4a8a5a;
+  --purple: #7a5a94;
+  --blue: #4a7a9a;
+  --gold: #8b6914;
+
+  --bg-ink: #f5f0e6;
+  --bg-ink-light: #ebe5d6;
+  --bg-card: #fffaf0;
+  --bg-card-hover: #f0e8d6;
+  --bg-panel: #f8f2e6;
+
+  --text-ink: #2a2010;
+  --text-dim: #8a7a6a;
+  --text-bright: #1a1008;
+
+  --border-ink: #d0c0a0;
+  --border-gold: rgba(139, 105, 20, 0.4);
+
+  --glow-gold: rgba(139, 105, 20, 0.1);
+  --glow-jade: rgba(58, 122, 90, 0.1);
+}
+
+/* 全局滚动条 */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-ink);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-dim);
+}
+
+button {
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* 水墨云雾动画 */
+@keyframes ink-float {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.3; }
+  50% { transform: translateY(-10px) scale(1.05); opacity: 0.5; }
+}
+
+@keyframes ink-glow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes ink-shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}

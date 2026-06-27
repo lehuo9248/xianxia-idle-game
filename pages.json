@@ -1,0 +1,17 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "凡人修仙传",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "凡人修仙传",
+    "navigationBarBackgroundColor": "#1a1a2e",
+    "backgroundColor": "#0a0a12"
+  }
+}

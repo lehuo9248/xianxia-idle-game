@@ -1,0 +1,14 @@
+{
+  "name": "凡人修仙传",
+  "appid": "",
+  "description": "凡人流修仙放置游戏",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "凡人修仙传 · 放置修仙",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}
